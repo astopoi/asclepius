@@ -105,7 +105,7 @@
               <img
                 alt="Generated medical AI readiness illustration"
                 class="mx-auto w-full max-w-2xl rounded-[1.5rem] object-cover"
-                src="/assets/archangel-hero.png"
+                :src="heroImage"
               />
             </div>
             <div class="border-t border-blue-100 pt-6 text-center">
@@ -444,6 +444,7 @@
 <script setup lang="ts">
 import { ref } from "vue";
 import { useRouter } from "vue-router";
+import heroImage from "@/assets/archangel-hero.png";
 import {
   BookOpenCheck,
   BrainCircuit,
